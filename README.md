@@ -1,9 +1,30 @@
 # LeetCode Arai60
 
 ## 問題
-[コーディング面接対策のために解きたいLeetCode 60問 | 新井康平](https://1kohei1.com/leetcode/)
+[コーディング面接対策のために解きたい LeetCode 60 問 | 新井康平](https://1kohei1.com/leetcode/)
 
 
 ## 進め方
-[Arai 60で取り組んだコーディングの練習方法 — hayapenguin.com](https://hayapenguin.com/articles/how-to-practice-coding-effectively)
+[Arai 60 で取り組んだコーディングの練習方法 — hayapenguin.com](https://hayapenguin.com/articles/how-to-practice-coding-effectively)
+
+### レビュー前
+1. 問題を解く。感じたことなどをメモする。
+解けない場合は、解答を見る。
+そして、見ずに自分で書いてみる。10 分以内。
+
+2. 他の人の解答を見てみる。最低 2 つ。
+コメントを踏まえて、自分で書いてみる。10 分以内。
+
+3. すこし休憩してから、もう一度書いてみる。
+(翌日以降、次の問題に着手するタイミングでも良い)
+
+### レビュー後
+4. レビューを頂けたら、それを踏まえてもう一度書いてみる。
+
+5. 時間をあけて、もう一度、要点を押さえた実装が書けるか確認する。
+(翌日以降、次の問題に着手するタイミングで)
+
+### 備考
+- 都度、md にはメモを残すこと。
+- まずは Python でやってみる。気になれば C でも。
 
