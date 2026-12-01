@@ -6,21 +6,14 @@ class ListNode:
 
 class Solution:
     def hasCycle(self, head: Optional[ListNode]) -> bool:
-        arrived_nodes = set()
-        current_node = head
+        slow_node = head
+        fast_node = head
 
-        while True:
-            arrived_nodes.add(current_node.val)
-            if head.next == None:
-                return False
-            current_node = head.next
-            if head.val in arrived_nodes:
+        while fast_node and fast_node.next:
+            slow_node = slow_node.next
+            fast_node = fast_node.next.next
+
+            if slow_node == fast_node:
                 return True
 
-
-
-
-
-
-                
-
+        return False
