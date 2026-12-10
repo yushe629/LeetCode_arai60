@@ -139,8 +139,25 @@ $$
 x \equiv -y \equiv z \pmod{L}
 $$
 
-と整理できる。すなわち、`A`から`B`までのステップ数は、`C`から`B`までの移動と、ループを 0 回以上巡回したステップ数に一致する
+と整理できる。すなわち、`A`から`B`までのステップ数は、`C`から` B`までの移動と、ループを 0 回以上巡回したステップ数に一致する
 
 よって、`A`, `C`から 1 ステップずつ同時に進めると、`B`で一致することが示された。
 
 ## Step3
+
+日をあけて実施
+```python
+class Solution:
+    def detectCycle(self, head: Optional[ListNode]) -> Optional[ListNode]:
+        arrived_nodes = set()
+        node = head
+
+        while node is not None:
+            if node in arrived_nodes:
+                return node
+
+            arrived_nodes.add(node)
+            node = node.next
+
+        return None
+```
