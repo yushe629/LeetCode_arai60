@@ -27,9 +27,22 @@ if [[ -e "$problem_dir" ]]; then
     exit 1
 fi
 
-mkdir -p -- "$problem_dir"
+title=${problem_name//_/ }
+if [[ $title =~ ^([0-9]+)(.*)$ ]]; then
+    title="${BASH_REMATCH[1]}.${BASH_REMATCH[2]}"
+fi
+
+if ! git -C "$script_dir" show-ref --verify --quiet refs/heads/main; then
+    echo "Error: local branch 'main' does not exist." >&2
+    exit 1
+fi
+
+git -C "$script_dir" switch --no-track -c "$problem_name" refs/heads/main
+
+mkdir -p -- "$script_dir/problems"
+mkdir -- "$problem_dir"
+printf '# %s\n' "$title" > "$problem_dir/$problem_name.md"
 touch -- \
-    "$problem_dir/$problem_name.md" \
     "$problem_dir/step1.py" \
     "$problem_dir/step2.py" \
     "$problem_dir/step3.py"
